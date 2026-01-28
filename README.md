@@ -1,0 +1,1 @@
+ローディングアニメーション。border-radiusの値をfancy-border-radiusから参照
